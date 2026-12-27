@@ -1,0 +1,17 @@
+{
+  "id": "com.example.netease",
+  "name": "NetEase",
+  "description": "Play songs from NetEase Cloud Music, matched by Deezer track",
+  "version": "1.0.0",
+  "licence": "MIT",
+  "entry": "worker.js",
+  "does": [
+    "stream"
+  ],
+  "hosts": [
+    "ncm.squid.wtf",
+    "api.deezer.com"
+  ],
+  "settings": [],
+  "resources": []
+}
